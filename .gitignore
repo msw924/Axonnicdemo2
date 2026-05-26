@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.so
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+app-ts/dist/
+app-ts/dist-ui/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.cursor/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local env overrides (do not commit; .env.example is committed)
+.env
+
+# Captures and local data (optional; remove if you want to commit samples)
+captures/
+# data/*.csv
+# data/*.npy
+data/capture*.json
+data/raw/
+
+# Live demo recordings (large; not in repo—see README “Live demo data”)
+data/live_demo/
+
+# Movement-labelled crop CSVs (generated under data/; keep local)
+data/movement_labels/
+
+# Large non-code/vendor artifacts (keep local only)
+docs/*.pcapng
+docs/oldBP/
+docs/oldBP/bin/
+docs/oldBP/Drivers/
+docs/oldBP/manuals/
+docs/oldBP/Uninstall.exe
+models/*.joblib
+models/comparison.json
+models/eval_selection.json
+scratch/
+
+scripts/_scratch/

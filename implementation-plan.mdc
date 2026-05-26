@@ -1,0 +1,73 @@
+# newBP implementation plan
+
+## Section A — MEACS listener and frame capture
+
+- [x] **1. Project bootstrap and rules** — cursor_project_rules, implementation-plan, scripts/
+  - Done: Added cursor_project_rules/meacs-newbp-context.mdc, implementation-plan.mdc, scripts/ with README.
+- [x] **2. TCP listener with handshake** — meacs_listener.py bind 45453, 0x81/82/85/80 handshake
+  - Done: meacs_listener.py with handshake, timeout, configurable port and --verbose.
+- [x] **3. Frame parser** — meacs_frames.py parse_frames(), header/separator constants
+  - Done: meacs_frames.py with FRAME_HEADER_PREFIX, BLOCK_SEPARATOR, parse_frames() yielding (offset, length, payload).
+- [x] **4. Stream reading and frame capture** — capture mode, write frames to captures/
+  - Done: --capture-frames N and --capture-dir; frames written to captures/, first 16 bytes logged.
+- [x] **5. Optional: pcap replay** — scripts/replay_pcap.py
+  - Done: scripts/replay_pcap.py extracts device→laptop TCP payload, runs parse_frames (requires scapy).
+- [x] **6. Documentation** — README.md, this plan updated
+  - Done: README with run instructions and Section B pointer; plan checkboxes and summaries above.
+
+## Section B — ML model and live movement visualization
+
+- [x] **B.1. Decoded sample format** — meacs_decode.py (scaffold until frame layout known)
+  - Done: meacs_decode.py with decode_frame() returning (channels, timestamp); SAMPLE_RATE_HZ, CHANNEL_COUNT placeholders.
+- [x] **B.2. Ingest existing data** — ml/dataset.py loader, scripts/convert_data.py if needed
+  - Done: load_segments() for CSV/NPY under data/, windows_from_segments(); scripts/convert_data.py stub.
+- [x] **B.3. ML model** — ml/features.py, ml/train.py, save to models/
+  - Done: features.py extract_features(); train.py sklearn RandomForest, joblib save to models/; inference.py load_model, predict().
+- [x] **B.3b. Multi-model EMG training (RF, SVM, LDA, GB, KNN, MLP)** — models_registry, feature set registry, ONNX export by model name
+  - Done: ml/models_registry.py (RF, SVM, LDA, GB, KNN, optional XGBoost); ml/features/ package with primary, secondary time/freq/cross and config; train.py trains all and writes comparison.json; export_onnx.py --model/ENV; optional train_mlp.py, train_cnn.py; scripts/train_all_emg_models.py.
+- [x] **B.4. Live app** — superseded by TS.1 (TypeScript/Node app-ts). Python app/ removed.
+- [x] **B.5. Docs** — README Section B, implementation-plan Section B
+  - Done: README Section B (data, train, live app); plan Section B checkboxes and summaries above; cursor_project_rules already reference ML.
+
+## Live app in TypeScript (ONNX inference)
+
+- [x] **TS.1** — app-ts/ Node/TS project, MEACS TCP listener + frame parser, decoder scaffold, features.ts, ONNX inference, HTTP API, public/index.html
+  - Done: 100% TypeScript/Node live app; Python only for ml/train.py and ml/export_onnx.py. Run: cd app-ts && npm run dev.
+- [x] **TS.2** — React + Vite + Tailwind + shadcn/ui SPA (`app-ts/frontend/`), Live + Label routes, stacked per-channel charts (Chart.js), server serves `dist-ui/` SPA
+  - Done: Scaffolded `frontend/` with shadcn components, `react-router-dom`, `LabelPage` + `StackedChannelCharts`, `LivePage`; `server.ts` serves static assets and SPA fallback from `dist-ui/`; removed vanilla `public/index.html` and `public/label.html`; root `npm run build` in app-ts builds frontend then `tsc`. Dev: Vite proxy to API or build then `npm run dev`.
+- [x] **TS.3** — Label page viewport-filled channel stack: flex layout, measured row heights (`channelStackLayout`), shared Y scaling (`chartScaling`), UI for amplitude/Y mode/padding/gain/sample window/reset, steelblue styling
+  - Done: `Layout`/`LabelPage` flex chain; `StackedChannelCharts` ResizeObserver + `getRowHeightPx`; `chartScaling.ts` Y-range modes, padding, gain (gain<1 zoom in); Label scaling controls and mobile saved-segments scroll; vertical gain formula corrected to `halfSpan *= gain`.
+- [x] **TS.4** — Movement-based labelling: rubber-band selection, `movement_labels/` tree (six movements + `other/`), deterministic filenames, overwrite 409 + AlertDialog, unified source path for `live_demo` NPY
+  - Done: `config.movementLabelsDir`, `resolveLabelSourcePath` + `saveMovementLabelSegment` in `server.ts`; `segmentHighlightPlugin` + hover in `StackedChannelCharts`; `LabelPage` movement select, custom label for Other, Radix `AlertDialog`; `data/README.md` updated.
+- [x] **TS.5** — Live demo AUX + dual DA: `.sig` decode, catalog + extended `/api/label/data`, trial/canonical overlay order, seconds axis + overlays, paired two-export save, deterministic movement manifest ids
+  - Done: `live-demo-sig.ts`, `GET /api/label/live-demo-catalog`, AUX/nominal fields and dual-channel layout in `server.ts`; `LabelPage` live trial controls + dual save queue; `liveDemoOverlaysPlugin` + DA section headers in `StackedChannelCharts`; `data/README.md` and `.env.example` live-demo env vars.
+  - Done: `saveMovementLabelSegment` uses SHA-256–derived ids; `buildSegmentCsv` supports `.sig`; legacy `saveLabelSegment` writes UUID filenames under `movement_labels/_import/` (no `labelled_segments/`).
+- [x] **TS.6** — Label UI: full-stack live-demo AUX overlay + no preview sample cap
+  - Done: `LabelPage` no longer sends `maxSamples`; `LiveDemoStackOverlay` draws pulse/window bands/lines across all channels; per-chart `liveDemoOverlaysPlugin` kept registered but disabled so overlays are not duplicated.
+- [x] **TS.7** — Label chart: lines-only overlays, larger viewport, fullscreen
+  - Done: Removed green nominal-window fills (`LiveDemoStackOverlay` + legacy `liveDemoOverlaysPlugin`); segment selection uses vertical lines (`segmentHighlightPlugin`); label route uses wider layout, tall Channels card, wrapper `flex-1` for `StackedChannelCharts`; Full screen button uses Fullscreen API on the Channels card.
+- [x] **TS.8** — Live-demo grey overlays from `manual_windows.csv` (Python parity)
+  - Done: `server.ts` loads `data/live_demo/manual_windows.csv` keyed by `trial` + `emg_file` basename; removed equal-split `nominalMovementWindows` from API and overlay-order UI; AUX pulse unchanged; caption text updated.
+- [x] **TS.9** — Single label output dir + segment gallery
+  - Done: Removed `labelled_segments/` and `config.labelledSegmentsDir`; `saveLabelSegment` writes under `movement_labels/_import/`; `resolveMovementLabelsDataPath` + `resolveLabelSourcePath` loads cropped CSVs; docs/README point at `movement_labels/` only. Added `segmentViewerFilters.ts`, `SegmentCropPreview`, Label page gallery (trial All vs PaPi, DA/pair filters) with inline stacked charts per saved crop.
+- [x] **TS.10** — Trial filter on Saved segments; previews follow
+  - Done: `LabelPage` Trial `<Select>` moved to the Saved segments header; list and crop previews both use `filteredGallerySegments` from `filterSegmentsForGallery`. Empty copy for no segments vs no filter match; Segment previews help text updated.
+- [x] **TS.11** — Segment highlight fill, lens placement, endpoint sliders, performance
+  - Done: `segmentHighlightPlugin` draws a band before datasets; `StackedChannelCharts` uses press-drag-release lens (pointer capture + `setChartScaling` window), `Decimation` + LTTB when the window is large, rAF-throttled lens moves and segment sliders; `LabelPage` restores pre-lens window on commit/cancel/Esc, skip-commit ref on Esc mid-drag, and two range sliders when both endpoints are set. `npm run build` in `app-ts/frontend` passes.
+- [x] **TS.12** — Horizontal zoom slider + pan; remove lens gesture
+  - Done: Removed temporary lens placement; `LabelPage` adds a Horizontal zoom range control (updates `sampleWindowMin`/`Max` with centered span) and `onHorizontalPanDelta`; `StackedChannelCharts` uses pointer drag past a pixel threshold to pan (rAF-batched deltas) and tap/short click for segment selection when `onHorizontalPanDelta` is set; crop preview keeps Chart.js `onClick` only. `npm run build` in `app-ts/frontend` passes.
+- [x] **TS.13** — Label trial load: faster chart + AUX/manual overlay fix
+  - Done: `LabelPage` passes explicit `useAuxForRequest` into `/api/label/data`, aborts superseded fetches, and refetches AUX only from the checkbox handler (removed the `useEffect` that could reload the previous trial). Server defaults `NEWBP_LABEL_SIG_PREVIEW_MAX_SAMPLES` (500k) for live_demo `.sig` only, partial file read in `decodeEmgSigFile`, `totalSamples` from file size when preview-capped, cached `manual_windows.csv` parse, and grey window lines from CSV whenever rows exist (not gated on AUX). Client: strided chart points for huge windows; `computeBaseYRange` without flattening all samples. `npm run build` in `app-ts` passes.
+- [x] **TS.14** — Label tool: manifest upsert, min-length gate, saved overlays, keyboard, file filter, lazy previews
+  - Done: `saveMovementLabelSegment` upserts `labelling.json` by deterministic id (removes duplicate rows, unlinks superseded CSVs under `movement_labels/`); `deleteLabelSegment` removes all rows with id and distinct crops. `GET /api/label/config` + `NEWBP_LABEL_MIN_SEGMENT_SAMPLES` / `NEWBP_LABEL_REJECT_SHORT`; movement POST returns 400 `SEGMENT_TOO_SHORT` when enforced. `ml/train.py` reads min window via `get_label_min_segment_samples()`. `savedSegmentsOverlayPlugin` + `LabelPage` filter list + Ctrl/Cmd+Enter, Esc, Shift/Alt arrows; trial order checklist marks saved labels; `SegmentCropPreview` uses `IntersectionObserver` to defer `/api/label/data`. `.env.example` updated. `npm run build` in `app-ts` passes.
+- [x] **TS.15** — Zoomed chart: horizontal swipe / trackpad pan
+  - Done: `StackedChannelCharts` adds non-passive `wheel` on the chart scroll area to pan via `deltaX` or Shift+vertical delta (with `deltaMode` scaling), skips `ctrlKey` (pinch), reuses rAF-batched `schedulePan`; resolves canvas from event target for hit-testing; pointer-down resolves canvas from wrapper for touch; `touch-action: pan-y` when zoomed so horizontal swipes reach pointer pan. `LabelPage` copy updated for pan gestures.
+  - Done: Verified `npm run build` in `app-ts/frontend` and `npm run build` in `app-ts`.
+- [x] **TS.16** — Grouped training (80/20), final-all-data mode, artifact versioning, live model APIs + Model selection UI, feature parity for `full` in `features.ts`, prediction smoothing
+  - Done: `ml/dataset.py` segment groups via `labelling.json`; `ml/train.py` selection/final modes + `eval_selection.json`; `scripts/train_all_emg_models.py` + `scripts/emg_data_quality.py` + `scripts/DEMO_RETRAIN.md`; `app-ts` `/api/models*`, `active_model.json`, `LivePage` model card, `features.ts` aligned with Python full set; inference loop uses live `num_channels` + smoothing.
+  - Done: Tightened training hygiene: CSV parsing excludes the label column from feature channels; `GroupShuffleSplit` groups windows by `SegmentRecord.recording_key` when available to prevent session-level leakage across train/val; drops mixed channel-layout segments before training; `scratch/debug_group_leakage.py` provides a fast split audit.
+- [x] **TS.17** — Live Monitor waveform, light sidebar, terminal + MATLAB verify
+  - Done: Inference loop trims parsed stream after decode and fills live preview ring; `GET /api/live/preview`; Monitor polls and renders `StackedChannelCharts`; light `:root` sidebar CSS; `scripts/extract_meacs_tcp_payload.py`, `scripts/verify_meacs_stream.ts`, `scripts/matlab/plot_meacs_verify.m`; `docs/MEACS_CONNECTION.md` parity section updated. `npm run build` in `app-ts` passes.
+- [x] **TS.18** — Live Monitor display layer, controls, and long-window performance
+  - Done: Added full-rate ring + display-layer aggregation (`rms`/`mav`/`peak`) with adaptive coarsening, activation strip data, window stats, and prediction timeline payload fields in `/api/live/preview`; added env-driven monitor settings for history/bin/smoothing and monitor-specific prediction smoothing.
+  - Done: Upgraded Monitor UI with a settings box (period/bin/aggregation/smoothing), pause/resume, chart scaling toolbar (log/y-range/padding/zoom), RMS activation strip, and prediction timeline; added aggregation unit tests and updated `.env.example` + docs. `npm test` and `npm run build` in `app-ts` pass.

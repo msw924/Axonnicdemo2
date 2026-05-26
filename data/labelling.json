@@ -1,0 +1,1108 @@
+{
+  "segments": [
+    {
+      "id": "450340763a6f1ab47e408d71e0a199c4",
+      "sourcePath": "live_demo/PaPi11032026_231543/PaPi11032026_231543_M02DA2_EMG_raw.sig",
+      "startSample": 44025,
+      "endSample": 61424,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_231543_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "3029e75c57a47a7e28fa683878bc0596",
+      "sourcePath": "live_demo/PaPi11032026_231543/PaPi11032026_231543_M02DA1_EMG_raw.sig",
+      "startSample": 43903,
+      "endSample": 62125,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_231543_M02DA1_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "030f8036a42bc468fd49ec49f9ec8035",
+      "sourcePath": "live_demo/PaPi11032026_231543/PaPi11032026_231543_M02DA1_EMG_raw.sig",
+      "startSample": 64090,
+      "endSample": 82353,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_231543_M02DA1_EMG_raw_side.csv"
+    },
+    {
+      "id": "382cd8957772bc5c9d0841c5a0826216",
+      "sourcePath": "live_demo/PaPi11032026_231543/PaPi11032026_231543_M02DA2_EMG_raw.sig",
+      "startSample": 64090,
+      "endSample": 82353,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_231543_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "62356d1f17cd861360d191e9bb7a54c2",
+      "sourcePath": "live_demo/PaPi11032026_231543/PaPi11032026_231543_M02DA1_EMG_raw.sig",
+      "startSample": 84863,
+      "endSample": 103043,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_231543_M02DA1_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "2e9dc314ff66c16c399b1ffa40d37ec1",
+      "sourcePath": "live_demo/PaPi11032026_231543/PaPi11032026_231543_M02DA2_EMG_raw.sig",
+      "startSample": 84863,
+      "endSample": 103043,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_231543_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "d3f0fa65a42bcb5a3ac8e62f89f3f83f",
+      "sourcePath": "live_demo/PaPi11032026_231543/PaPi11032026_231543_M02DA1_EMG_raw.sig",
+      "startSample": 104969,
+      "endSample": 123316,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_231543_M02DA1_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "ad430641d136dd5da25e6c1947a70277",
+      "sourcePath": "live_demo/PaPi11032026_231543/PaPi11032026_231543_M02DA2_EMG_raw.sig",
+      "startSample": 104969,
+      "endSample": 123316,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_231543_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "33b56e4d53d82f41eac3d07e3facbb98",
+      "sourcePath": "live_demo/PaPi11032026_231543/PaPi11032026_231543_M02DA1_EMG_raw.sig",
+      "startSample": 126249,
+      "endSample": 143590,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_231543_M02DA1_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "216b32f31d2ed98bfc60813bf86174a7",
+      "sourcePath": "live_demo/PaPi11032026_231543/PaPi11032026_231543_M02DA2_EMG_raw.sig",
+      "startSample": 126249,
+      "endSample": 143590,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_231543_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "807402de0e9a02ec2870b5f3ad711942",
+      "sourcePath": "live_demo/PaPi11032026_231543/PaPi11032026_231543_M02DA1_EMG_raw.sig",
+      "startSample": 22440,
+      "endSample": 41725,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_231543_M02DA1_EMG_raw_fist.csv"
+    },
+    {
+      "id": "5bd659083e2ce8235e83a9feedbdd942",
+      "sourcePath": "live_demo/PaPi11032026_231543/PaPi11032026_231543_M02DA2_EMG_raw.sig",
+      "startSample": 22440,
+      "endSample": 41725,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_231543_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "bb2e44834edad8ef37f8be07d7e5bc97",
+      "sourcePath": "live_demo/PaPi11032026_231836/PaPi11032026_231836_M02DA1_EMG_raw.sig",
+      "startSample": 28338,
+      "endSample": 47685,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_231836_M02DA1_EMG_raw_side.csv"
+    },
+    {
+      "id": "a780e6bdd072156285b453e6fc29edc7",
+      "sourcePath": "live_demo/PaPi11032026_231836/PaPi11032026_231836_M02DA2_EMG_raw.sig",
+      "startSample": 28338,
+      "endSample": 47685,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_231836_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "2ecaf74f1ba77c7a6c96f7113ea0b701",
+      "sourcePath": "live_demo/PaPi11032026_231836/PaPi11032026_231836_M02DA1_EMG_raw.sig",
+      "startSample": 50132,
+      "endSample": 67825,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_231836_M02DA1_EMG_raw_fist.csv"
+    },
+    {
+      "id": "9d0ae378def4bf6f278c0b26d7a823d7",
+      "sourcePath": "live_demo/PaPi11032026_231836/PaPi11032026_231836_M02DA2_EMG_raw.sig",
+      "startSample": 50132,
+      "endSample": 67825,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_231836_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "876c8d1aad1a55a637e5c359a73c532c",
+      "sourcePath": "live_demo/PaPi11032026_231836/PaPi11032026_231836_M02DA1_EMG_raw.sig",
+      "startSample": 70558,
+      "endSample": 87530,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_231836_M02DA1_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "b034f7b74032c6ff9a7cd1d687dd2168",
+      "sourcePath": "live_demo/PaPi11032026_231836/PaPi11032026_231836_M02DA2_EMG_raw.sig",
+      "startSample": 70558,
+      "endSample": 87530,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_231836_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "3b7466aeca9e34f370ffb48e1f1c8abc",
+      "sourcePath": "live_demo/PaPi11032026_231836/PaPi11032026_231836_M02DA1_EMG_raw.sig",
+      "startSample": 90511,
+      "endSample": 108950,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_231836_M02DA1_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "ea0d6317a1435726ed3da0d4a95a20b4",
+      "sourcePath": "live_demo/PaPi11032026_231836/PaPi11032026_231836_M02DA2_EMG_raw.sig",
+      "startSample": 90511,
+      "endSample": 108950,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_231836_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "4566f300d27c68c7d389368cd455a3fd",
+      "sourcePath": "live_demo/PaPi11032026_231836/PaPi11032026_231836_M02DA1_EMG_raw.sig",
+      "startSample": 112138,
+      "endSample": 129457,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_231836_M02DA1_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "9f1e1e1855a01d7402aec61c0df845d0",
+      "sourcePath": "live_demo/PaPi11032026_231836/PaPi11032026_231836_M02DA2_EMG_raw.sig",
+      "startSample": 112138,
+      "endSample": 129457,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_231836_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "c234c1cd66dbf5aeb50560225f9dce48",
+      "sourcePath": "live_demo/PaPi11032026_231836/PaPi11032026_231836_M02DA1_EMG_raw.sig",
+      "startSample": 132732,
+      "endSample": 150223,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_231836_M02DA1_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "28ff317ead4bcf7582292f9273160ad2",
+      "sourcePath": "live_demo/PaPi11032026_231836/PaPi11032026_231836_M02DA2_EMG_raw.sig",
+      "startSample": 132732,
+      "endSample": 150223,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_231836_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "487af8f59c78d3a098da7bf71565c4f6",
+      "sourcePath": "live_demo/PaPi11032026_232010/PaPi11032026_232010_M02DA1_EMG_raw.sig",
+      "startSample": 27622,
+      "endSample": 50474,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_232010_M02DA1_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "a7438cbc7d7baa0d49652e8d4d1b75fd",
+      "sourcePath": "live_demo/PaPi11032026_232010/PaPi11032026_232010_M02DA2_EMG_raw.sig",
+      "startSample": 27622,
+      "endSample": 50474,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_232010_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "0b00b377bb637ac6109282b4a9fcccd4",
+      "sourcePath": "live_demo/PaPi11032026_232010/PaPi11032026_232010_M02DA1_EMG_raw.sig",
+      "startSample": 52723,
+      "endSample": 66759,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_232010_M02DA1_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "d0555e0ee4af382cb50e457c67ad324d",
+      "sourcePath": "live_demo/PaPi11032026_232010/PaPi11032026_232010_M02DA2_EMG_raw.sig",
+      "startSample": 52723,
+      "endSample": 66759,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_232010_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "9bbbe62c9074f683be94618936e06002",
+      "sourcePath": "live_demo/PaPi11032026_232010/PaPi11032026_232010_M02DA1_EMG_raw.sig",
+      "startSample": 69369,
+      "endSample": 86914,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_232010_M02DA1_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "60a7bced84661263ba03a5bd27add7cc",
+      "sourcePath": "live_demo/PaPi11032026_232010/PaPi11032026_232010_M02DA2_EMG_raw.sig",
+      "startSample": 69369,
+      "endSample": 86914,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_232010_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "4877506e8837034121c0ead479131fe8",
+      "sourcePath": "live_demo/PaPi11032026_232010/PaPi11032026_232010_M02DA1_EMG_raw.sig",
+      "startSample": 89794,
+      "endSample": 107339,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_232010_M02DA1_EMG_raw_fist.csv"
+    },
+    {
+      "id": "9936f26bae62e4a9c6a04adc0764e03d",
+      "sourcePath": "live_demo/PaPi11032026_232010/PaPi11032026_232010_M02DA2_EMG_raw.sig",
+      "startSample": 89794,
+      "endSample": 107339,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_232010_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "b3002628df717430d426f3badaad7d1b",
+      "sourcePath": "live_demo/PaPi11032026_232010/PaPi11032026_232010_M02DA1_EMG_raw.sig",
+      "startSample": 109319,
+      "endSample": 128303,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_232010_M02DA1_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "fb2ae705e37b9344280a60da671e1108",
+      "sourcePath": "live_demo/PaPi11032026_232010/PaPi11032026_232010_M02DA2_EMG_raw.sig",
+      "startSample": 109319,
+      "endSample": 128303,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_232010_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "3f5a235c88a1787c83e187141ecad97d",
+      "sourcePath": "live_demo/PaPi11032026_232010/PaPi11032026_232010_M02DA1_EMG_raw.sig",
+      "startSample": 130463,
+      "endSample": 148098,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_232010_M02DA1_EMG_raw_side.csv"
+    },
+    {
+      "id": "471df41cf210b9467b6bf8aba8139cbb",
+      "sourcePath": "live_demo/PaPi11032026_232010/PaPi11032026_232010_M02DA2_EMG_raw.sig",
+      "startSample": 130463,
+      "endSample": 148098,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_232010_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "5c2e8738916c9859a5ac1168e2c0dd7d",
+      "sourcePath": "live_demo/PaPi11032026_232145/PaPi11032026_232145_M02DA2_EMG_raw.sig",
+      "startSample": 20895,
+      "endSample": 39199,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_232145_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "ac72565644f7a62a58d34cb7a9dddf22",
+      "sourcePath": "live_demo/PaPi11032026_232145/PaPi11032026_232145_M02DA2_EMG_raw.sig",
+      "startSample": 41623,
+      "endSample": 58841,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_232145_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "e443d4b8054563c4d07a91a923d57a5c",
+      "sourcePath": "live_demo/PaPi11032026_232145/PaPi11032026_232145_M02DA2_EMG_raw.sig",
+      "startSample": 62434,
+      "endSample": 76810,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_232145_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "bc922d212f56208d092cc744ef2720e5",
+      "sourcePath": "live_demo/PaPi11032026_232145/PaPi11032026_232145_M02DA2_EMG_raw.sig",
+      "startSample": 81739,
+      "endSample": 100377,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_232145_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "9cb16250a2fa563d85082b1dcbcce058",
+      "sourcePath": "live_demo/PaPi11032026_232145/PaPi11032026_232145_M02DA2_EMG_raw.sig",
+      "startSample": 102717,
+      "endSample": 120770,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_232145_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "e3ec915fff20d65a0fd6f587142afc8a",
+      "sourcePath": "live_demo/PaPi11032026_232145/PaPi11032026_232145_M02DA2_EMG_raw.sig",
+      "startSample": 122442,
+      "endSample": 127874,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_232145_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "a33430079fbdbe0227d63f54ea5e78e2",
+      "sourcePath": "live_demo/PaPi11032026_232414/PaPi11032026_232414_M02DA2_EMG_raw.sig",
+      "startSample": 29362,
+      "endSample": 48237,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_232414_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "34e338c3bfe1e74d75e2710a5ed5088c",
+      "sourcePath": "live_demo/PaPi11032026_232414/PaPi11032026_232414_M02DA2_EMG_raw.sig",
+      "startSample": 51344,
+      "endSample": 68821,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_232414_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "e048c01bb2e4d5cb4f57f2a61844f7de",
+      "sourcePath": "live_demo/PaPi11032026_232414/PaPi11032026_232414_M02DA2_EMG_raw.sig",
+      "startSample": 70998,
+      "endSample": 89951,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_232414_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "44a27adaf3473e9dfc02665ff945538d",
+      "sourcePath": "live_demo/PaPi11032026_232414/PaPi11032026_232414_M02DA2_EMG_raw.sig",
+      "startSample": 92438,
+      "endSample": 110459,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_232414_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "8f95f433a66f81c21951f9a5ad7863ea",
+      "sourcePath": "live_demo/PaPi11032026_232414/PaPi11032026_232414_M02DA2_EMG_raw.sig",
+      "startSample": 112638,
+      "endSample": 130271,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_232414_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "0eaf781a82bbe605abae6cb8fbf3d944",
+      "sourcePath": "live_demo/PaPi11032026_232414/PaPi11032026_232414_M02DA2_EMG_raw.sig",
+      "startSample": 132687,
+      "endSample": 150941,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_232414_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "cc7e326032e92bd2fbf025efc7b2f57d",
+      "sourcePath": "live_demo/PaPi11032026_232546/PaPi11032026_232546_M02DA2_EMG_raw.sig",
+      "startSample": 25252,
+      "endSample": 42963,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_232546_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "ad12fb95fa50bde552277152a97664da",
+      "sourcePath": "live_demo/PaPi11032026_232546/PaPi11032026_232546_M02DA2_EMG_raw.sig",
+      "startSample": 45020,
+      "endSample": 62045,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_232546_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "530254c0ebd5ca9293e693e49c4e58f2",
+      "sourcePath": "live_demo/PaPi11032026_232546/PaPi11032026_232546_M02DA2_EMG_raw.sig",
+      "startSample": 65816,
+      "endSample": 81584,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_232546_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "c62536ef7b39cf3812375c66993feecf",
+      "sourcePath": "live_demo/PaPi11032026_232546/PaPi11032026_232546_M02DA2_EMG_raw.sig",
+      "startSample": 85583,
+      "endSample": 105579,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_232546_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "76e7370db77799cf90460ad8b99070b8",
+      "sourcePath": "live_demo/PaPi11032026_232546/PaPi11032026_232546_M02DA2_EMG_raw.sig",
+      "startSample": 108778,
+      "endSample": 124661,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_232546_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "067aa85b15908aab716483384d4cb208",
+      "sourcePath": "live_demo/PaPi11032026_232546/PaPi11032026_232546_M02DA2_EMG_raw.sig",
+      "startSample": 127403,
+      "endSample": 144428,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_232546_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "7423bd0c16a9a8b8542a044c7693c71b",
+      "sourcePath": "live_demo/PaPi11032026_232713/PaPi11032026_232713_M02DA2_EMG_raw.sig",
+      "startSample": 26968,
+      "endSample": 45382,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_232713_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "09f4c3975418fe00c80f9bf7360bbcc4",
+      "sourcePath": "live_demo/PaPi11032026_232713/PaPi11032026_232713_M02DA2_EMG_raw.sig",
+      "startSample": 47610,
+      "endSample": 65786,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_232713_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "b74dd7ff2a2a70903135d8e1e4a3f788",
+      "sourcePath": "live_demo/PaPi11032026_232713/PaPi11032026_232713_M02DA2_EMG_raw.sig",
+      "startSample": 68601,
+      "endSample": 85956,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_232713_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "3188d713c490dc59ae6245622e680b3b",
+      "sourcePath": "live_demo/PaPi11032026_232713/PaPi11032026_232713_M02DA2_EMG_raw.sig",
+      "startSample": 89005,
+      "endSample": 107064,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_232713_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "f576167aeefef466f9e56396cde2e340",
+      "sourcePath": "live_demo/PaPi11032026_232713/PaPi11032026_232713_M02DA2_EMG_raw.sig",
+      "startSample": 109058,
+      "endSample": 126999,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_232713_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "0295993a8980e50741d2420584e548f1",
+      "sourcePath": "live_demo/PaPi11032026_232713/PaPi11032026_232713_M02DA2_EMG_raw.sig",
+      "startSample": 129696,
+      "endSample": 146935,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_232713_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "4e85fb949d84cd4e520aa55397e931d8",
+      "sourcePath": "live_demo/PaPi11032026_232852/PaPi11032026_232852_M02DA1_EMG_raw.sig",
+      "startSample": 45692,
+      "endSample": 64639,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_232852_M02DA1_EMG_raw_side.csv"
+    },
+    {
+      "id": "ee64fb7f47453f816f2d35999ca275ce",
+      "sourcePath": "live_demo/PaPi11032026_232852/PaPi11032026_232852_M02DA1_EMG_raw.sig",
+      "startSample": 67155,
+      "endSample": 84639,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_232852_M02DA1_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "72642987b4525ab5cf1fd000759b1253",
+      "sourcePath": "live_demo/PaPi11032026_232852/PaPi11032026_232852_M02DA1_EMG_raw.sig",
+      "startSample": 87156,
+      "endSample": 103713,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_232852_M02DA1_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "a6838224d63f80ffd78004646e0c1564",
+      "sourcePath": "live_demo/PaPi11032026_232852/PaPi11032026_232852_M02DA1_EMG_raw.sig",
+      "startSample": 107819,
+      "endSample": 124244,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_232852_M02DA1_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "8a4b5d91d308801e73fee4562f11c0a3",
+      "sourcePath": "live_demo/PaPi11032026_232852/PaPi11032026_232852_M02DA1_EMG_raw.sig",
+      "startSample": 130337,
+      "endSample": 144510,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_232852_M02DA1_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "c6a7be69f17eaf169262e6150f5e5f71",
+      "sourcePath": "live_demo/PaPi11032026_232852/PaPi11032026_232852_M02DA1_EMG_raw.sig",
+      "startSample": 148881,
+      "endSample": 166232,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_232852_M02DA1_EMG_raw_fist.csv"
+    },
+    {
+      "id": "04d64264624750f65f6a1168090ecef7",
+      "sourcePath": "live_demo/PaPi11032026_233100/PaPi11032026_233100_M02DA1_EMG_raw.sig",
+      "startSample": 22217,
+      "endSample": 34510,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_233100_M02DA1_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "2ffe5b7b14a8b62e605bcef6744d0fdf",
+      "sourcePath": "live_demo/PaPi11032026_233100/PaPi11032026_233100_M02DA2_EMG_raw.sig",
+      "startSample": 22217,
+      "endSample": 34510,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_233100_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "d35a80b8186d5a18c6c329660066d3a7",
+      "sourcePath": "live_demo/PaPi11032026_233100/PaPi11032026_233100_M02DA1_EMG_raw.sig",
+      "startSample": 41840,
+      "endSample": 58080,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_233100_M02DA1_EMG_raw_fist.csv"
+    },
+    {
+      "id": "df317726aa1a7c67f91a47703d70c80c",
+      "sourcePath": "live_demo/PaPi11032026_233100/PaPi11032026_233100_M02DA2_EMG_raw.sig",
+      "startSample": 41840,
+      "endSample": 58080,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_233100_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "c7287d1246544dd2b6cbe7e9090bd477",
+      "sourcePath": "live_demo/PaPi11032026_233100/PaPi11032026_233100_M02DA1_EMG_raw.sig",
+      "startSample": 61915,
+      "endSample": 79621,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_233100_M02DA1_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "99cc960388b6f900e01ee4d08c2de4d8",
+      "sourcePath": "live_demo/PaPi11032026_233100/PaPi11032026_233100_M02DA2_EMG_raw.sig",
+      "startSample": 61915,
+      "endSample": 79621,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_233100_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "f463b08aefd89065a7536316d55c968f",
+      "sourcePath": "live_demo/PaPi11032026_233100/PaPi11032026_233100_M02DA1_EMG_raw.sig",
+      "startSample": 82215,
+      "endSample": 100485,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_233100_M02DA1_EMG_raw_side.csv"
+    },
+    {
+      "id": "f81540da6e37e16c29f47f7f668f82fc",
+      "sourcePath": "live_demo/PaPi11032026_233100/PaPi11032026_233100_M02DA2_EMG_raw.sig",
+      "startSample": 82215,
+      "endSample": 100485,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_233100_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "2555250a57d9ee7fd67b25e89d554d24",
+      "sourcePath": "live_demo/PaPi11032026_233100/PaPi11032026_233100_M02DA1_EMG_raw.sig",
+      "startSample": 103417,
+      "endSample": 121010,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_233100_M02DA1_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "8843a250d7c260ee1c6ae93d851c42c5",
+      "sourcePath": "live_demo/PaPi11032026_233100/PaPi11032026_233100_M02DA2_EMG_raw.sig",
+      "startSample": 103417,
+      "endSample": 121010,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_233100_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "5a7eca8bbc826eba31f993c234922826",
+      "sourcePath": "live_demo/PaPi11032026_233100/PaPi11032026_233100_M02DA1_EMG_raw.sig",
+      "startSample": 125183,
+      "endSample": 141084,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_233100_M02DA1_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "44f357f1d9f93590a8fc8874c7135afe",
+      "sourcePath": "live_demo/PaPi11032026_233100/PaPi11032026_233100_M02DA2_EMG_raw.sig",
+      "startSample": 125183,
+      "endSample": 141084,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_233100_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "1e85b03fcf156b62a6e73e40193b4e1a",
+      "sourcePath": "live_demo/PaPi11032026_233228/PaPi11032026_233228_M02DA1_EMG_raw.sig",
+      "startSample": 27622,
+      "endSample": 45806,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_233228_M02DA1_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "795d16c2f16d709eda70315312f69b6f",
+      "sourcePath": "live_demo/PaPi11032026_233228/PaPi11032026_233228_M02DA2_EMG_raw.sig",
+      "startSample": 27622,
+      "endSample": 45806,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_233228_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "ab7d31400faf7c2b8cb910ca874212b5",
+      "sourcePath": "live_demo/PaPi11032026_233228/PaPi11032026_233228_M02DA1_EMG_raw.sig",
+      "startSample": 48285,
+      "endSample": 66112,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_233228_M02DA1_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "c7ee4ba5fc2e3c4a8f1dc2260a540526",
+      "sourcePath": "live_demo/PaPi11032026_233228/PaPi11032026_233228_M02DA2_EMG_raw.sig",
+      "startSample": 48285,
+      "endSample": 66112,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_233228_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "56838336e5bdab4e7e401728a66e11e3",
+      "sourcePath": "live_demo/PaPi11032026_233228/PaPi11032026_233228_M02DA1_EMG_raw.sig",
+      "startSample": 68945,
+      "endSample": 86417,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_233228_M02DA1_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "d71260355022a707139c8ad42830e16f",
+      "sourcePath": "live_demo/PaPi11032026_233228/PaPi11032026_233228_M02DA2_EMG_raw.sig",
+      "startSample": 68945,
+      "endSample": 86417,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_233228_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "2a89607f0d163c1101c2967c1d928d30",
+      "sourcePath": "live_demo/PaPi11032026_233228/PaPi11032026_233228_M02DA1_EMG_raw.sig",
+      "startSample": 90077,
+      "endSample": 107313,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_233228_M02DA1_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "40804db9a4b5c62c0668fef0368d44f6",
+      "sourcePath": "live_demo/PaPi11032026_233228/PaPi11032026_233228_M02DA2_EMG_raw.sig",
+      "startSample": 90077,
+      "endSample": 107313,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_233228_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "137afc7ebcec9d676745e28a4eb43439",
+      "sourcePath": "live_demo/PaPi11032026_233228/PaPi11032026_233228_M02DA1_EMG_raw.sig",
+      "startSample": 110029,
+      "endSample": 127501,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_233228_M02DA1_EMG_raw_side.csv"
+    },
+    {
+      "id": "fcd1e5b08c37f324e4d4a45930316f0e",
+      "sourcePath": "live_demo/PaPi11032026_233228/PaPi11032026_233228_M02DA2_EMG_raw.sig",
+      "startSample": 110029,
+      "endSample": 127501,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_233228_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "141cd9d24fb59466f902baa5ecff5f32",
+      "sourcePath": "live_demo/PaPi11032026_233228/PaPi11032026_233228_M02DA1_EMG_raw.sig",
+      "startSample": 131633,
+      "endSample": 147925,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_233228_M02DA1_EMG_raw_fist.csv"
+    },
+    {
+      "id": "4d234dfd287de45baea333324dc1a62c",
+      "sourcePath": "live_demo/PaPi11032026_233228/PaPi11032026_233228_M02DA2_EMG_raw.sig",
+      "startSample": 131633,
+      "endSample": 147925,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_233228_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "815ca9cb52a7e12f15f4d78e8d94f073",
+      "sourcePath": "live_demo/PaPi11032026_233357/PaPi11032026_233357_M02DA1_EMG_raw.sig",
+      "startSample": 28561,
+      "endSample": 46926,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_233357_M02DA1_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "efab80cc24056e259988d18ffa9d2f29",
+      "sourcePath": "live_demo/PaPi11032026_233357/PaPi11032026_233357_M02DA2_EMG_raw.sig",
+      "startSample": 28561,
+      "endSample": 46926,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_233357_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "4573ff07126bedc7d63ff0917f58a0ac",
+      "sourcePath": "live_demo/PaPi11032026_233357/PaPi11032026_233357_M02DA1_EMG_raw.sig",
+      "startSample": 50647,
+      "endSample": 67689,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_233357_M02DA1_EMG_raw_fist.csv"
+    },
+    {
+      "id": "2288aedd34f5b530cf4057a2caf13229",
+      "sourcePath": "live_demo/PaPi11032026_233357/PaPi11032026_233357_M02DA2_EMG_raw.sig",
+      "startSample": 50647,
+      "endSample": 67689,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_233357_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "6948642afbdfe61cd8dd03c896b57739",
+      "sourcePath": "live_demo/PaPi11032026_233357/PaPi11032026_233357_M02DA1_EMG_raw.sig",
+      "startSample": 71170,
+      "endSample": 88452,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_233357_M02DA1_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "dc6923ff838d881cc1467d2aaacf3072",
+      "sourcePath": "live_demo/PaPi11032026_233357/PaPi11032026_233357_M02DA2_EMG_raw.sig",
+      "startSample": 71170,
+      "endSample": 88452,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_233357_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "2a59938d2dede752af6b5dbf9a6d8f49",
+      "sourcePath": "live_demo/PaPi11032026_233357/PaPi11032026_233357_M02DA1_EMG_raw.sig",
+      "startSample": 90492,
+      "endSample": 108375,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_233357_M02DA1_EMG_raw_side.csv"
+    },
+    {
+      "id": "929b1c3f5331efcd26ffc9a0242621bd",
+      "sourcePath": "live_demo/PaPi11032026_233357/PaPi11032026_233357_M02DA2_EMG_raw.sig",
+      "startSample": 90492,
+      "endSample": 108375,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_233357_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "15a99df57e954c7ec519639e6a985e9b",
+      "sourcePath": "live_demo/PaPi11032026_233357/PaPi11032026_233357_M02DA1_EMG_raw.sig",
+      "startSample": 111375,
+      "endSample": 129258,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_233357_M02DA1_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "68bf48980be8254cb39e07b5bb0b0d51",
+      "sourcePath": "live_demo/PaPi11032026_233357/PaPi11032026_233357_M02DA2_EMG_raw.sig",
+      "startSample": 111375,
+      "endSample": 129258,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_233357_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "fccdaee80551eb87c6d6272774813b66",
+      "sourcePath": "live_demo/PaPi11032026_233357/PaPi11032026_233357_M02DA1_EMG_raw.sig",
+      "startSample": 132498,
+      "endSample": 150021,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_233357_M02DA1_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "8fcb3301698647bff0d1996ebb951153",
+      "sourcePath": "live_demo/PaPi11032026_233357/PaPi11032026_233357_M02DA2_EMG_raw.sig",
+      "startSample": 132498,
+      "endSample": 150021,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_233357_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "79cc351d42643bc8596034ad1856fb52",
+      "sourcePath": "live_demo/PaPi11032026_233623/PaPi11032026_233623_M02DA1_EMG_raw.sig",
+      "startSample": 24044,
+      "endSample": 41734,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_233623_M02DA1_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "49c52b122e59597fed8bac0f0aa9f95b",
+      "sourcePath": "live_demo/PaPi11032026_233623/PaPi11032026_233623_M02DA2_EMG_raw.sig",
+      "startSample": 24044,
+      "endSample": 41734,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_233623_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "6f9b697600fc0871245989ec307b7ad5",
+      "sourcePath": "live_demo/PaPi11032026_233623/PaPi11032026_233623_M02DA1_EMG_raw.sig",
+      "startSample": 45318,
+      "endSample": 63468,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_233623_M02DA1_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "67e4000b8ba562eead0010af9f316111",
+      "sourcePath": "live_demo/PaPi11032026_233623/PaPi11032026_233623_M02DA2_EMG_raw.sig",
+      "startSample": 45318,
+      "endSample": 63468,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_233623_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "5b1adb6270bccf336f0240d977312d2c",
+      "sourcePath": "live_demo/PaPi11032026_233623/PaPi11032026_233623_M02DA1_EMG_raw.sig",
+      "startSample": 65896,
+      "endSample": 83237,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_233623_M02DA1_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "38f45e3977cf9ab983b61375e5894158",
+      "sourcePath": "live_demo/PaPi11032026_233623/PaPi11032026_233623_M02DA2_EMG_raw.sig",
+      "startSample": 65896,
+      "endSample": 83237,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_233623_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "8575910045368297ffbe45583dd18b66",
+      "sourcePath": "live_demo/PaPi11032026_233623/PaPi11032026_233623_M02DA1_EMG_raw.sig",
+      "startSample": 87167,
+      "endSample": 104624,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_233623_M02DA1_EMG_raw_fist.csv"
+    },
+    {
+      "id": "7a1a396353339d725e347e2b9f419007",
+      "sourcePath": "live_demo/PaPi11032026_233623/PaPi11032026_233623_M02DA2_EMG_raw.sig",
+      "startSample": 87167,
+      "endSample": 104624,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_233623_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "95f7c04e520656daf23829752149c8cf",
+      "sourcePath": "live_demo/PaPi11032026_233623/PaPi11032026_233623_M02DA1_EMG_raw.sig",
+      "startSample": 108208,
+      "endSample": 125433,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_233623_M02DA1_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "f8278f5afbd9b4c533a24e2322993490",
+      "sourcePath": "live_demo/PaPi11032026_233623/PaPi11032026_233623_M02DA2_EMG_raw.sig",
+      "startSample": 108208,
+      "endSample": 125433,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_233623_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "92ea67eaf50e34c9a80c97b842b6e3b7",
+      "sourcePath": "live_demo/PaPi11032026_233623/PaPi11032026_233623_M02DA1_EMG_raw.sig",
+      "startSample": 127745,
+      "endSample": 145664,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_233623_M02DA1_EMG_raw_side.csv"
+    },
+    {
+      "id": "d3a7def288c34aae17d48a4cf94643bd",
+      "sourcePath": "live_demo/PaPi11032026_233623/PaPi11032026_233623_M02DA2_EMG_raw.sig",
+      "startSample": 127745,
+      "endSample": 145664,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_233623_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "ccfeba89013a8073398bfbf52004a561",
+      "sourcePath": "live_demo/PaPi11032026_233750/PaPi11032026_233750_M02DA1_EMG_raw.sig",
+      "startSample": 26182,
+      "endSample": 42838,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_233750_M02DA1_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "52944895552e84f7fc6b8b302310c467",
+      "sourcePath": "live_demo/PaPi11032026_233750/PaPi11032026_233750_M02DA2_EMG_raw.sig",
+      "startSample": 26182,
+      "endSample": 42838,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_233750_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "25daa79e8afbf9a90e36f68ee2de547a",
+      "sourcePath": "live_demo/PaPi11032026_233750/PaPi11032026_233750_M02DA1_EMG_raw.sig",
+      "startSample": 44906,
+      "endSample": 62477,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_233750_M02DA1_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "71f0ec0d327d8d94ad8416cfdc24d571",
+      "sourcePath": "live_demo/PaPi11032026_233750/PaPi11032026_233750_M02DA2_EMG_raw.sig",
+      "startSample": 44906,
+      "endSample": 62477,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_233750_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "60ef8f268dc912b44f737dc373a53aa4",
+      "sourcePath": "live_demo/PaPi11032026_233750/PaPi11032026_233750_M02DA1_EMG_raw.sig",
+      "startSample": 65119,
+      "endSample": 83265,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_233750_M02DA1_EMG_raw_side.csv"
+    },
+    {
+      "id": "ddc46ee2b1a0659599f23f4c35b63e69",
+      "sourcePath": "live_demo/PaPi11032026_233750/PaPi11032026_233750_M02DA2_EMG_raw.sig",
+      "startSample": 65119,
+      "endSample": 83265,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_233750_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "f09b9d074d5faeb34fe20cfc0a8de2c8",
+      "sourcePath": "live_demo/PaPi11032026_233750/PaPi11032026_233750_M02DA1_EMG_raw.sig",
+      "startSample": 85677,
+      "endSample": 103708,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_233750_M02DA1_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "8d6ee3606bfe4b82f322bcc3cfb1c91b",
+      "sourcePath": "live_demo/PaPi11032026_233750/PaPi11032026_233750_M02DA2_EMG_raw.sig",
+      "startSample": 85677,
+      "endSample": 103708,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_233750_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "9011b426b55cd896a757c89e7d85fd52",
+      "sourcePath": "live_demo/PaPi11032026_233750/PaPi11032026_233750_M02DA1_EMG_raw.sig",
+      "startSample": 106809,
+      "endSample": 124610,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_233750_M02DA1_EMG_raw_fist.csv"
+    },
+    {
+      "id": "2d3aa9ba2e97ffd98c1a03ba754b20ae",
+      "sourcePath": "live_demo/PaPi11032026_233750/PaPi11032026_233750_M02DA2_EMG_raw.sig",
+      "startSample": 106809,
+      "endSample": 124610,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_233750_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "4aa364478b2a5cab45dd05f34e5183f5",
+      "sourcePath": "live_demo/PaPi11032026_233750/PaPi11032026_233750_M02DA1_EMG_raw.sig",
+      "startSample": 126677,
+      "endSample": 145053,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_233750_M02DA1_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "a99abbac78d102994228f5b5ea036ff4",
+      "sourcePath": "live_demo/PaPi11032026_233750/PaPi11032026_233750_M02DA2_EMG_raw.sig",
+      "startSample": 126677,
+      "endSample": 145053,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_233750_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "efb0527cc4e28b3b9fbede0ea3b9fbe6",
+      "sourcePath": "live_demo/PaPi11032026_233913/PaPi11032026_233913_M02DA1_EMG_raw.sig",
+      "startSample": 27707,
+      "endSample": 46619,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_233913_M02DA1_EMG_raw_fist.csv"
+    },
+    {
+      "id": "f7fb0e383cbca00661ffca8cb9bffa60",
+      "sourcePath": "live_demo/PaPi11032026_233913/PaPi11032026_233913_M02DA2_EMG_raw.sig",
+      "startSample": 27707,
+      "endSample": 46619,
+      "label": "fist",
+      "croppedPath": "movement_labels/fist/PaPi11032026_233913_M02DA2_EMG_raw_fist.csv"
+    },
+    {
+      "id": "cd365a8db35385bcd195af95a46774e9",
+      "sourcePath": "live_demo/PaPi11032026_233913/PaPi11032026_233913_M02DA1_EMG_raw.sig",
+      "startSample": 49116,
+      "endSample": 68026,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_233913_M02DA1_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "e173120891ef493ee729da04d226d61d",
+      "sourcePath": "live_demo/PaPi11032026_233913/PaPi11032026_233913_M02DA2_EMG_raw.sig",
+      "startSample": 49116,
+      "endSample": 68026,
+      "label": "Wrist Extension",
+      "croppedPath": "movement_labels/Wrist_Extension/PaPi11032026_233913_M02DA2_EMG_raw_Wrist_Extension.csv"
+    },
+    {
+      "id": "6b9e51aa6e687c5e24deb14f235f2d1e",
+      "sourcePath": "live_demo/PaPi11032026_233913/PaPi11032026_233913_M02DA1_EMG_raw.sig",
+      "startSample": 69928,
+      "endSample": 88005,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_233913_M02DA1_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "bd7b3cea576eaabc7515f06db1c322f2",
+      "sourcePath": "live_demo/PaPi11032026_233913/PaPi11032026_233913_M02DA2_EMG_raw.sig",
+      "startSample": 69928,
+      "endSample": 88005,
+      "label": "3-Finger Flexion",
+      "croppedPath": "movement_labels/3-Finger_Flexion/PaPi11032026_233913_M02DA2_EMG_raw_3-Finger_Flexion.csv"
+    },
+    {
+      "id": "d3d3db93ffadadf598b1bd1396fdfa91",
+      "sourcePath": "live_demo/PaPi11032026_233913/PaPi11032026_233913_M02DA1_EMG_raw.sig",
+      "startSample": 89551,
+      "endSample": 108460,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_233913_M02DA1_EMG_raw_side.csv"
+    },
+    {
+      "id": "972d7363e0984899dc7e0e762245fd16",
+      "sourcePath": "live_demo/PaPi11032026_233913/PaPi11032026_233913_M02DA2_EMG_raw.sig",
+      "startSample": 89551,
+      "endSample": 108460,
+      "label": "side",
+      "croppedPath": "movement_labels/side/PaPi11032026_233913_M02DA2_EMG_raw_side.csv"
+    },
+    {
+      "id": "61c7188f225457d4bac90b468ef8f407",
+      "sourcePath": "live_demo/PaPi11032026_233913/PaPi11032026_233913_M02DA1_EMG_raw.sig",
+      "startSample": 111434,
+      "endSample": 128678,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_233913_M02DA1_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "2e3f7bb948873f58b0db89ec2cf098c3",
+      "sourcePath": "live_demo/PaPi11032026_233913/PaPi11032026_233913_M02DA2_EMG_raw.sig",
+      "startSample": 111434,
+      "endSample": 128678,
+      "label": "Wrist Flexion",
+      "croppedPath": "movement_labels/Wrist_Flexion/PaPi11032026_233913_M02DA2_EMG_raw_Wrist_Flexion.csv"
+    },
+    {
+      "id": "2a3e0b6bce6b146949f599b922b1efe5",
+      "sourcePath": "live_demo/PaPi11032026_233913/PaPi11032026_233913_M02DA1_EMG_raw.sig",
+      "startSample": 131294,
+      "endSample": 149252,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_233913_M02DA1_EMG_raw_3-Finger_Extension.csv"
+    },
+    {
+      "id": "4bab1572e3f3381a84b8c0f5cc8c9494",
+      "sourcePath": "live_demo/PaPi11032026_233913/PaPi11032026_233913_M02DA2_EMG_raw.sig",
+      "startSample": 131294,
+      "endSample": 149252,
+      "label": "3-Finger Extension",
+      "croppedPath": "movement_labels/3-Finger_Extension/PaPi11032026_233913_M02DA2_EMG_raw_3-Finger_Extension.csv"
+    }
+  ]
+}

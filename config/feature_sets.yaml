@@ -1,0 +1,6 @@
+# Feature set config. Used by ml/features/registry when present.
+# Env override: AXONNIC_FEATURE_SET (primary | primary+time | primary+time+freq | full)
+# Default feature set for training/export when not set: primary
+
+wamp_threshold: 0.01   # Willison amplitude threshold (optional: "auto" later)
+band_edges: [0.0, 0.33, 0.66, 1.0]   # fractions of Nyquist for band powers

@@ -1,0 +1,26 @@
+{
+  "name": "axonnic-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm run build --prefix frontend && tsc",
+    "build:server": "tsc",
+    "build:frontend": "npm run build --prefix frontend",
+    "dev": "tsx src/server.ts",
+    "start": "node dist/server.js",
+    "test": "tsx --test src/*.test.ts",
+    "verify:meacs": "tsx ../scripts/verify_meacs_stream.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "onnxruntime-node": "^1.26.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

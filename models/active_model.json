@@ -1,0 +1,6 @@
+{
+  "artifact_dir": "models/artifacts/rf_v1",
+  "onnx_path": "models/artifacts/rf_v1/movement_model.onnx",
+  "meta_path": "models/artifacts/rf_v1/movement_model_meta.json",
+  "activated_at": "2026-04-22T23:18:36.559Z"
+}

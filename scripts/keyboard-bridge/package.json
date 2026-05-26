@@ -1,0 +1,9 @@
+{
+  "name": "axonnic-keyboard-bridge",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Host-side bridge: forwards Axonnic key events to the macOS OS via osascript",
+  "scripts": {
+    "start": "node index.mjs"
+  }
+}

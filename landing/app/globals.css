@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #0D1A3C;
+  --color-foreground: #F2EAD6;
+  --color-card: #142552;
+  --color-border: rgba(242, 234, 214, 0.14);
+  --color-muted: #07112A;
+  --color-muted-foreground: #6E7791;
+  --color-primary: #ED5A1F;
+  --color-primary-foreground: #0D1A3C;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-fraunces: var(--font-fraunces);
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0D1A3C;
+  color: #F2EAD6;
+  font-weight: 300;
+  overflow-x: hidden;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+/* Glassmorphism utility */
+.glass {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  background: rgba(242, 234, 214, 0.04);
+  border: 1px solid rgba(242, 234, 214, 0.1);
+}
+
+/* Gradient text — orange */
+.gradient-text {
+  background: linear-gradient(135deg, #ED5A1F, #F47A45);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Animated gradient border on hover */
+.gradient-border {
+  position: relative;
+}
+.gradient-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, #ED5A1F, #F47A45);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.gradient-border:hover::before {
+  opacity: 1;
+}
+
+/* ── Layer 1: 5 large solid circles ── */
+.big-circle {
+  position: absolute;
+  border-radius: 50%;
+  will-change: transform;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  background: #ED5A1F;
+  opacity: 0.12;
+}
+
+.big-circle:nth-child(1) { width: 600px; height: 600px; left: 0%;   top: -8%;  animation: bigFloat1 26s ease-in-out infinite; }
+.big-circle:nth-child(2) { width: 520px; height: 520px; left: 62%;  top: -2%;  animation: bigFloat2 30s ease-in-out infinite 3s; }
+.big-circle:nth-child(3) { width: 680px; height: 680px; left: -2%;  top: 38%;  animation: bigFloat3 24s ease-in-out infinite 6s; }
+.big-circle:nth-child(4) { width: 560px; height: 560px; left: 58%;  top: 42%;  animation: bigFloat4 28s ease-in-out infinite 2s; }
+.big-circle:nth-child(5) { width: 620px; height: 620px; left: 25%;  top: 65%;  animation: bigFloat5 27s ease-in-out infinite 8s; }
+
+@keyframes bigFloat1 {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  33% { transform: translate3d(40px, 15vh, 0); }
+  66% { transform: translate3d(-20px, 8vh, 0); }
+}
+@keyframes bigFloat2 {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  33% { transform: translate3d(-35px, 12vh, 0); }
+  66% { transform: translate3d(25px, 20vh, 0); }
+}
+@keyframes bigFloat3 {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  33% { transform: translate3d(30px, -18vh, 0); }
+  66% { transform: translate3d(-40px, 10vh, 0); }
+}
+@keyframes bigFloat4 {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  33% { transform: translate3d(-30px, -22vh, 0); }
+  66% { transform: translate3d(35px, -10vh, 0); }
+}
+@keyframes bigFloat5 {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  33% { transform: translate3d(35px, -28vh, 0); }
+  66% { transform: translate3d(-25px, -15vh, 0); }
+}
+
+/* ── Layer 2: 15 lava circles with goo filter ── */
+.lava-layer {
+  filter: url(#lava-goo);
+  -webkit-filter: url(#lava-goo);
+  opacity: 0.16;
+}
+
+.lava-circle {
+  position: absolute;
+  border-radius: 50%;
+  will-change: transform;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  background: #ED5A1F;
+  opacity: 1;
+  bottom: -10%;
+}
+
+.lava-circle:nth-child(1)  { width: 180px; height: 180px; left: 5%;   animation: rise1 20s ease-in-out infinite; }
+.lava-circle:nth-child(2)  { width: 140px; height: 140px; left: 15%;  animation: rise2 25s ease-in-out infinite 1s; }
+.lava-circle:nth-child(3)  { width: 200px; height: 200px; left: 28%;  animation: rise3 18s ease-in-out infinite 2s; }
+.lava-circle:nth-child(4)  { width: 120px; height: 120px; left: 38%;  animation: rise1 22s ease-in-out infinite 3s; }
+.lava-circle:nth-child(5)  { width: 240px; height: 240px; left: 50%;  animation: rise2 27s ease-in-out infinite 0.5s; }
+.lava-circle:nth-child(6)  { width: 160px; height: 160px; left: 62%;  animation: rise3 21s ease-in-out infinite 1.5s; }
+.lava-circle:nth-child(7)  { width: 190px; height: 190px; left: 72%;  animation: rise1 23s ease-in-out infinite 2.5s; }
+.lava-circle:nth-child(8)  { width: 130px; height: 130px; left: 85%;  animation: rise2 19s ease-in-out infinite 3.5s; }
+.lava-circle:nth-child(9)  { width: 210px; height: 210px; left: 10%;  animation: rise3 26s ease-in-out infinite 4s; }
+.lava-circle:nth-child(10) { width: 150px; height: 150px; left: 42%;  animation: rise1 17s ease-in-out infinite 4.5s; }
+.lava-circle:nth-child(11) { width: 170px; height: 170px; left: 58%;  animation: rise2 22s ease-in-out infinite 5s; }
+.lava-circle:nth-child(12) { width: 220px; height: 220px; left: 78%;  animation: rise3 20s ease-in-out infinite 5.5s; }
+.lava-circle:nth-child(13) { width: 140px; height: 140px; left: 22%;  animation: rise1 28s ease-in-out infinite 6s; }
+.lava-circle:nth-child(14) { width: 200px; height: 200px; left: 90%;  animation: rise2 18s ease-in-out infinite 6.5s; }
+.lava-circle:nth-child(15) { width: 160px; height: 160px; left: 48%;  animation: rise3 24s ease-in-out infinite 7s; }
+
+@keyframes rise1 {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(30px, -110vh, 0); }
+}
+@keyframes rise2 {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(-25px, -115vh, 0); }
+}
+@keyframes rise3 {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(20px, -105vh, 0); }
+}
+
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.count-up-visible {
+  animation: countUp 0.6s ease-out forwards;
+}
+
+@keyframes scanLine {
+  0% { transform: translateX(0%); opacity: 0.8; }
+  100% { transform: translateX(100%); opacity: 0.4; }
+}
+
+/* Reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  .big-circle,
+  .lava-circle,
+  .animate-pulse,
+  .animate-bounce,
+  .animate-ping {
+    animation: none !important;
+  }
+}

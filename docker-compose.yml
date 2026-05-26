@@ -1,0 +1,80 @@
+name: axonnic
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: axonnic
+      POSTGRES_USER: axonnic
+      POSTGRES_PASSWORD: dev
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U axonnic"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  app:
+    build: .
+    image: axonnic-app
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "0.0.0.0:5050:5050"
+      - "0.0.0.0:45453:45453"
+      - "0.0.0.0:45453:45453/udp"
+    environment:
+      AXONNIC_DB_HOST: db
+      AXONNIC_DB_PORT: 5432
+      AXONNIC_DB_NAME: axonnic
+      AXONNIC_DB_USER: axonnic
+      AXONNIC_DB_PASSWORD: dev
+      AXONNIC_WEB_PORT: 5050
+      AXONNIC_MEACS_PORT: 45453
+      AXONNIC_DATA_DIR: ./data
+      AXONNIC_MODELS_DIR: ./models
+      AXONNIC_STORAGE_ROOT: ./storage
+      AXONNIC_FEATURE_SET: full
+      AXONNIC_MEACS_MDNS_ADVERTISE: "false"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./storage:/app/storage
+
+  app-objects:
+    image: axonnic-app        # reuses same built image — no rebuild needed
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "0.0.0.0:5051:5051"
+      - "0.0.0.0:45453:45453"
+      - "0.0.0.0:45453:45453/udp"
+    environment:
+      AXONNIC_DB_HOST: db
+      AXONNIC_DB_PORT: 5432
+      AXONNIC_DB_NAME: axonnic
+      AXONNIC_DB_USER: axonnic
+      AXONNIC_DB_PASSWORD: dev
+      AXONNIC_WEB_PORT: 5051
+      AXONNIC_MEACS_PORT: 45453
+      AXONNIC_DATA_DIR: ./data-objects
+      AXONNIC_MODELS_DIR: ./models-objects
+      AXONNIC_STORAGE_ROOT: ./storage-objects
+      AXONNIC_FEATURE_SET: full
+      AXONNIC_MEACS_MDNS_ADVERTISE: "false"
+      AXONNIC_CANONICAL_LABELS: "nothing,water bottle,bowl,phone,pen"
+    volumes:
+      - ./data-objects:/app/data-objects
+      - ./models-objects:/app/models-objects
+      - ./storage-objects:/app/storage-objects
+
+volumes:
+  pgdata:

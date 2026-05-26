@@ -1,0 +1,21 @@
+# newBP project context
+
+## Overview
+newBP has two sections: (A) MEACS TCP listener and frame capture for live EMG stream; (B) ML model trained on existing data and live app that applies the model to visualize movements in real time.
+
+## Section A — MEACS protocol
+- Device connects out to the host. App must listen (e.g. port 45453).
+- Handshake: send 0x81 → recv M02DA1; 0x82 → 0.5.5a; 0x85 → 0x11; 0x80 then stream.
+- Stream: framed binary; header sentinel `00 fe fe 00 00`, block separator `00 da 00 00`. Likely EMG channel samples.
+- Python for listener and frame parsing. Localhost/dev only until told to push.
+
+## Section B — ML and live app
+- **Config:** All parameters come from env; no hardcoded defaults. Copy `.env.example` to `.env`. Python reads env via `config/env.py` (loads `.env` from project root); app-ts via `app-ts/src/config.ts`.
+- Training uses existing labeled data (no data-collection pipeline required first). Data under `NEWBP_DATA_DIR` (default `data/`); can point at Dropbox (e.g. `live_demo/_cache_emg`). Loader in `ml/dataset.py`: CSV, NPY with same-name `.json`/`.txt`, or NPY with `NEWBP_LABEL_MANIFEST` / `NEWBP_DEFAULT_LABEL`.
+- Decoder (frame bytes → samples) must align with training data format for inference; scaffold in `meacs_decode.py` until frame layout is known.
+- Model paths: `NEWBP_MODELS_DIR` (default `models/`); `movement_model.joblib` (Python), `movement_model.onnx` (Node), `movement_model_meta.json`.
+- Live app: **TypeScript/Node** in `app-ts/` — MEACS TCP listener, frame parser, ONNX inference, HTTP API. **Web UI:** React + Vite + Tailwind + shadcn in `app-ts/frontend/`; build output `app-ts/dist-ui/` served by the same HTTP server. Run `cd app-ts && npm run build && npm run dev` (or Vite dev in `frontend/` with proxy to the API). Ports and paths from config (`NEWBP_MEACS_PORT`, `NEWBP_WEB_PORT`, etc.). No Python at runtime. Python only for training and `ml/export_onnx.py`.
+
+## Conventions
+- Single-use and test scripts go in `scripts/`.
+- Follow implementation-plan.mdc; after each step mark "Done" with a two-line summary.

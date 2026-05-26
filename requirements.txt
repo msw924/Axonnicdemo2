@@ -1,0 +1,23 @@
+# Listener-only: stdlib only (no install needed for Section A).
+
+# Config: load .env (config/env.py and all scripts that use config)
+python-dotenv
+
+# Section B — data/ML (for ml/train.py, ml/inference.py)
+numpy
+scikit-learn
+joblib
+
+# Optional: pcap replay (scripts/replay_pcap.py)
+# scapy
+
+# ONNX export (ml/export_onnx.py)
+skl2onnx
+onnx
+
+# Optional: XGBoost for training; onnxmltools for XGBoost -> ONNX
+xgboost
+onnxmltools
+
+# Optional: PyTorch MLP (ml/train_mlp.py)
+torch

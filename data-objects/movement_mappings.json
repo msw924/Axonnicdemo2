@@ -1,0 +1,7 @@
+[
+  { "movement": "nothing",      "keys": [], "mode": "tap", "confidenceMin": 0.65, "enabled": false },
+  { "movement": "water bottle", "keys": [], "mode": "tap", "confidenceMin": 0.65, "enabled": false },
+  { "movement": "bowl",         "keys": [], "mode": "tap", "confidenceMin": 0.65, "enabled": false },
+  { "movement": "phone",        "keys": [], "mode": "tap", "confidenceMin": 0.65, "enabled": false },
+  { "movement": "pen",          "keys": [], "mode": "tap", "confidenceMin": 0.65, "enabled": false }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "movement": "fist",
+    "keys": [
+      "space"
+    ],
+    "mode": "hold",
+    "confidenceMin": 0.7,
+    "enabled": true
+  },
+  {
+    "movement": "Wrist Flexion",
+    "keys": [
+      "ctrl"
+    ],
+    "mode": "hold",
+    "confidenceMin": 0.65,
+    "enabled": true
+  },
+  {
+    "movement": "side",
+    "keys": [
+      "right"
+    ],
+    "mode": "hold",
+    "confidenceMin": 0.65,
+    "enabled": true
+  },
+  {
+    "movement": "3-Finger Flexion",
+    "keys": [
+      "left"
+    ],
+    "mode": "hold",
+    "confidenceMin": 0.65,
+    "enabled": true
+  },
+  {
+    "movement": "3-Finger Extension",
+    "keys": [
+      "down"
+    ],
+    "mode": "hold",
+    "confidenceMin": 0.7,
+    "enabled": true
+  },
+  {
+    "movement": "Wrist Extension",
+    "keys": [
+      "up"
+    ],
+    "mode": "hold",
+    "confidenceMin": 0.65,
+    "enabled": true
+  }
+]
